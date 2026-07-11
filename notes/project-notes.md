@@ -28,3 +28,4 @@
 - 2026-07-11: docs: update notes on the BeforeRun project (22)
 - 2026-07-11: docs: update notes on the BeforeRun project (23)
 - 2026-07-11: docs: update notes on the BeforeRun project (24)
+- 2026-07-11: docs: update notes on the BeforeRun project (25)
